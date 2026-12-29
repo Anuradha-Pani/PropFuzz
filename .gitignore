@@ -1,0 +1,6 @@
+pilot/sir/
+pilot/build/
+*.exe
+*.o
+__pycache__/
+~$*
